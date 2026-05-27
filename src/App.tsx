@@ -101,7 +101,7 @@ const WhatsAppIcon = ({ className }: { className?: string }) => (
 );
 
 const App = () => {
-  const whatsappNumber = "919133316688";
+  const whatsappNumber = "918186006688";
   const defaultMessage = encodeURIComponent("Hello! I'd like to inquire about your testing services.");
 
   return (

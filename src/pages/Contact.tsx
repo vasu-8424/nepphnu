@@ -159,8 +159,11 @@ const Contact = () => (
                 </div>
                 <div>
                   <h4 className="font-semibold text-primary mb-1">Phone</h4>
-                  <a href="tel:+919133316688" className="text-muted-foreground hover:text-accent transition-colors">
-                    +91 9133316688
+                  <a href="tel:+918186006688" className="text-muted-foreground hover:text-accent transition-colors block">
+                    +91 8186006688
+                  </a>
+                  <a href="tel:+917207198207" className="text-muted-foreground hover:text-accent transition-colors block">
+                    +91 7207198207
                   </a>
                 </div>
               </div>
@@ -171,8 +174,8 @@ const Contact = () => (
                 </div>
                 <div>
                   <h4 className="font-semibold text-primary mb-1">Email</h4>
-                  <a href="mailto:nepphnutechnologiespvtltd@gmail.com" className="text-muted-foreground hover:text-accent transition-colors text-sm">
-                    nepphnutechnologiespvtltd@gmail.com
+                  <a href="mailto:info@nepphnu.com" className="text-muted-foreground hover:text-accent transition-colors text-sm">
+                    info@nepphnu.com
                   </a>
                 </div>
               </div>
@@ -183,12 +186,12 @@ const Contact = () => (
                 </div>
                 <div>
                   <h4 className="font-semibold text-primary mb-1">Address</h4>
-                  <p className="text-muted-foreground text-sm">
+                  <a href="https://maps.app.goo.gl/gB1getKmMZRE63Cf6?g_st=ic" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-accent transition-colors text-sm block">
                     Plot No.71, Near RIC front gate circle,<br />
                     Sulthanpur, Mallapur Village,<br />
                     Balapur mandal, Hyderabad 500005,<br />
                     Telangana.
-                  </p>
+                  </a>
                 </div>
               </div>
 

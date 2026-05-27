@@ -154,7 +154,7 @@ const QuoteForm = () => {
       `Specifications: ${form.specifications}%0A` +
       `Details: ${form.details}`;
     
-    window.open(`https://wa.me/919133316688?text=${message}`, "_blank");
+    window.open(`https://wa.me/917207198207?text=${message}`, "_blank");
   };
 
   const update = (field: string, value: string) =>

@@ -167,12 +167,14 @@ const Footer = () => {
           <div>
             <h4 className="font-display font-bold text-lg mb-4">Contact Info</h4>
             <ul className="space-y-3 text-sm text-primary-foreground/70">
-              <li>📞 +91 9133316688</li>
-              <li>✉️ nepphnutechnologiespvtltd@gmail.com</li>
+              <li>📞 +91 8186006688, +91 7207198207</li>
+              <li>✉️ info@nepphnu.com</li>
               <li className="leading-relaxed">
-                📍 Plot No.71, Near RIC front gate circle,<br />
-                Sulthanpur, Mallapur Village, Balapur mandal,<br />
-                Hyderabad – 500005, Telangana.
+                <a href="https://maps.app.goo.gl/gB1getKmMZRE63Cf6?g_st=ic" target="_blank" rel="noopener noreferrer" className="hover:text-blue-bright transition-colors">
+                  📍 Plot No.71, Near RIC front gate circle,<br />
+                  Sulthanpur, Mallapur Village, Balapur mandal,<br />
+                  Hyderabad – 500005, Telangana.
+                </a>
               </li>
               <li>
                 <a
