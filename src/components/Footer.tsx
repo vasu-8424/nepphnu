@@ -170,11 +170,20 @@ const Footer = () => {
               <li>📞 +91 8186006688, +91 7207198207</li>
               <li>✉️ info@nepphnu.com</li>
               <li className="leading-relaxed">
-                <a href="https://maps.app.goo.gl/gB1getKmMZRE63Cf6?g_st=ic" target="_blank" rel="noopener noreferrer" className="hover:text-blue-bright transition-colors">
+                <a href="https://maps.app.goo.gl/gB1getKmMZRE63Cf6?g_st=ic" target="_blank" rel="noopener noreferrer" className="hover:text-blue-bright transition-colors block mb-2">
                   📍 Plot No.71, Near RIC front gate circle,<br />
                   Sulthanpur, Mallapur Village, Balapur mandal,<br />
                   Hyderabad – 500005, Telangana.
                 </a>
+                <div className="w-full h-32 rounded-lg overflow-hidden border border-primary-foreground/20 relative mt-2">
+                  <iframe 
+                    src="https://maps.google.com/maps?q=NEPPHNU%20TECHNOLOGIES%20PVT.%20LTD.,%20Plot%20no.71,%20Survey%20no.%2052%20%26%2053,%20Sulthanpur,%20Mallapur,%20V,%20Balapur,%20Hyderabad,%20Telangana%20500005&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                    className="absolute inset-0 w-full h-full border-0"
+                    allowFullScreen={true}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
               </li>
               <li>
                 <a

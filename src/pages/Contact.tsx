@@ -192,6 +192,15 @@ const Contact = () => (
                     Balapur mandal, Hyderabad 500005,<br />
                     Telangana.
                   </a>
+                  <div className="w-full h-48 rounded-lg overflow-hidden border border-border mt-4 relative">
+                    <iframe 
+                      src="https://maps.google.com/maps?q=NEPPHNU%20TECHNOLOGIES%20PVT.%20LTD.,%20Plot%20no.71,%20Survey%20no.%2052%20%26%2053,%20Sulthanpur,%20Mallapur,%20V,%20Balapur,%20Hyderabad,%20Telangana%20500005&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                      className="absolute inset-0 w-full h-full border-0"
+                      allowFullScreen={true}
+                      loading="lazy"
+                      referrerPolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                  </div>
                 </div>
               </div>
 

@@ -6,24 +6,16 @@ import logo from "@/assets/nepphnu-logo.jpeg";
 
 const servicesDropdown = [
   {
-    heading: "Dynamic Testing",
+    heading: "Services",
     items: [
-      { label: "Sine & Random Vibration Test", hash: "vibration" },
-      { label: "Shock Test", hash: "shock" },
+      { label: "Vibration", hash: "vibration" },
+      { label: "Climatic Chamber", hash: "climatic-chamber" },
+      { label: "Hot Air Oven", hash: "hot-air-oven" },
+      { label: "Humidity Chamber", hash: "humidity-chamber" },
+      { label: "Drop Test", hash: "drop-test" },
+      { label: "Troppling Test", hash: "troppling-test" },
     ],
-  },
-  {
-    heading: "Environmental Testing",
-    items: [
-      { label: "Low Temperature Test (up to -70°C)", hash: "low-temp" },
-      { label: "High Temperature Test (up to +180°C)", hash: "high-temp" },
-      { label: "Humidity Test (up to 98% RH)", hash: "humidity" },
-      { label: "Thermal Cycling (10°C/min)", hash: "thermal-cycling" },
-      { label: "Damp Heat Test", hash: "damp-heat" },
-      { label: "Thermal Shock", hash: "thermal-shock" },
-      { label: "Tropical Exposure", hash: "tropical-exposure" },
-    ],
-  },
+  }
 ];
 
 const Navbar = () => {
