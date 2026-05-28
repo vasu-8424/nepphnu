@@ -38,7 +38,7 @@ const About = () => (
             </p>
           </motion.div>
           <motion.div {...fadeIn} transition={{ delay: 0.2 }}>
-            <img src={labInterior} alt="Lab Interior" className="rounded-xl shadow-xl w-full" />
+            <img src="/Who are we.JPG" alt="Who We Are" className="rounded-xl shadow-xl w-full" />
           </motion.div>
         </div>
       </div>
