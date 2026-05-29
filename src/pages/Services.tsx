@@ -119,9 +119,9 @@ const Services = () => {
                 transition={{ duration: 0.5 }}
                 className="w-full md:w-1/3 flex flex-col items-center"
               >
-                <div className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-8 border-accent/10 shadow-2xl mb-8 relative group bg-white flex items-center justify-center">
-                  <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 rounded-full pointer-events-none" />
-                  <img src={section.image} alt={section.category} className="w-full h-full p-6 object-contain group-hover:scale-110 transition-transform duration-700" />
+                <div className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden shadow-2xl mb-8 relative group border-4 border-accent/20">
+                  <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 pointer-events-none" />
+                  <img src={section.image} alt={section.category} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
                 </div>
                 <h2 className="text-3xl lg:text-4xl font-display font-bold text-primary text-center tracking-tight">{section.category}</h2>
                 <div className="w-16 h-1.5 bg-accent mt-5 rounded-full" />
