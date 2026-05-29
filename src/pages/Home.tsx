@@ -180,9 +180,9 @@ const highlights = [
 ];
 
 const services = [
-  { image: vibrationImg, title: "Environmental Simulation Testing", desc: "Controlled atmospheres and climatic conditions for accurate environmental testing." },
+  { image: "/Drop Test.png", title: "Environmental Simulation Testing", desc: "Controlled atmospheres and climatic conditions for accurate environmental testing." },
   { image: thermalShockImg, title: "Reliability & Stress Testing", desc: "Advanced equipment for accurate environmental and reliability testing." },
-  { image: shockImg, title: "Mechanical & Vibration Testing", desc: "Simulated transport and operational vibration for reliability analysis." },
+  { image: "/Vibration.JPG", title: "Mechanical & Vibration Testing", desc: "Simulated transport and operational vibration for reliability analysis." },
   { image: humidityImg, title: "Customized Test Programs", desc: "Tailored testing protocols aligned with client requirements and standards." },
 ];
 

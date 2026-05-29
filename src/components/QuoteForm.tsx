@@ -118,16 +118,20 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 
 const testingTypes = [
-  "Sine & Random Vibration Test",
-  "Shock Test",
-  "Low Temperature Test",
-  "High Temperature Test",
-  "Humidity Test",
-  "Thermal Cycling",
-  "Damp Heat Test",
-  "Thermal Shock",
-  "Tropical Exposure",
-  "Other",
+  "Low pressure (High altitude)",
+  "High temperature",
+  "Low temperature",
+  "Contamination by fluids",
+  "Rain",
+  "Humidity",
+  "Fungus",
+  "Salt fog",
+  "Sand and dust",
+  "Immersion",
+  "Acceleration",
+  "Vibration",
+  "Shock",
+  "Bump",
 ];
 
 const QuoteForm = () => {

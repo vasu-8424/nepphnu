@@ -109,19 +109,19 @@ const Services = () => {
         {serviceData.map((section, index) => (
           <section key={section.category} id={section.id} className={`py-16 ${index !== serviceData.length - 1 ? 'border-b border-border/50' : ''}`}>
             
-            <div className={`flex flex-col md:flex-row ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''} gap-12 lg:gap-20 items-center`}>
+            <div className="flex flex-col md:flex-row gap-12 lg:gap-20 items-center">
               
               {/* Image Column */}
               <motion.div 
-                initial={{ opacity: 0, x: index % 2 === 0 ? -30 : 30 }}
+                initial={{ opacity: 0, x: -30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
                 className="w-full md:w-1/3 flex flex-col items-center"
               >
-                <div className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-8 border-accent/10 shadow-2xl mb-8 relative group">
-                  <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 rounded-full" />
-                  <img src={section.image} alt={section.category} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                <div className="w-64 h-64 md:w-72 md:h-72 lg:w-80 lg:h-80 rounded-full overflow-hidden border-8 border-accent/10 shadow-2xl mb-8 relative group bg-white flex items-center justify-center">
+                  <div className="absolute inset-0 bg-accent/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-10 rounded-full pointer-events-none" />
+                  <img src={section.image} alt={section.category} className="w-full h-full p-6 object-contain group-hover:scale-110 transition-transform duration-700" />
                 </div>
                 <h2 className="text-3xl lg:text-4xl font-display font-bold text-primary text-center tracking-tight">{section.category}</h2>
                 <div className="w-16 h-1.5 bg-accent mt-5 rounded-full" />
@@ -129,7 +129,7 @@ const Services = () => {
 
               {/* Tests Column */}
               <motion.div 
-                initial={{ opacity: 0, x: index % 2 === 0 ? 30 : -30 }}
+                initial={{ opacity: 0, x: 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.2 }}
